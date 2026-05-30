@@ -1,0 +1,154 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 15px 60px;
+  background-color: black;
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  width: 50px;
+}
+
+.navbar a {
+  font-size: 1.1em;
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+}
+
+.navbar a:hover {
+  color: gold;
+  border-bottom: 2px solid gold;
+}
+
+/* PAGE BACKGROUND */
+.container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  background-image: url("/ContactUs.JPG");
+  background-size: cover;
+  background-position: center;
+
+  position: relative;
+}
+
+/* DARK OVERLAY (does NOT block clicks) */
+.container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 0;
+}
+
+/* FORM BOX */
+.container form {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 700px;
+
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+
+  border-radius: 15px;
+  padding: 30px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* TITLE */
+.container form h1 {
+  text-align: center;
+  color: white;
+}
+
+/* INPUTS */
+.container form input,
+.container form textarea {
+  width: 100%;
+  padding: 15px;
+  font-size: 16px;
+
+  border: none;
+  outline: none;
+  border-radius: 8px;
+
+  background: white;
+  color: black;
+
+  pointer-events: auto;
+}
+
+/* BIG TEXT AREA */
+.container form textarea {
+  min-height: 160px;
+  resize: none;
+}
+
+/* BUTTON */
+.container form #button {
+  background: gold;
+  color: black;
+  font-size: 18px;
+  font-weight: bold;
+
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.container form #button:hover {
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+.footer {
+  background: black;
+  color: white;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .navbar a {
+    margin-left: 10px;
+  }
+
+  .container form {
+    width: 90%;
+  }
+}

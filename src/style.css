@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 10px 50px;
+  background-color: black;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.logo {
+  width: 50px;
+}
+
+
+.navbar a {
+  font-size: 1.1em;
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: gold;
+  border-bottom: 2px solid gold;
+}
+
+
+.main {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 120px 50px 50px; 
+
+  background-image: url("/Coins.JPG");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.main h2 {
+  color: gold;
+  font-size: 1.6em;
+}
+
+.main h2 span {
+  font-size: 3em;
+  color: white;
+  display: block;
+}
+
+.main h3 {
+  color: gold;
+  font-size: 2em;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+
+.main-btn {
+  background: white;
+  padding: 15px 30px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.main-btn:hover {
+  background: gold;
+  color: white;
+  transform: scale(1.05);
+}
+
+
+.cards {
+ background-image: url("/BlackAndWhite.JPG");
+  padding: 100px 50px;
+  background-size: cover;
+  background-position: center;
+}
+
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  width: 250px;
+  margin: 10px;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.icon {
+  font-size: 50px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+
+.footer {
+  background: black;
+  color: white;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+@media screen and (max-width: 641px) {
+  body {
+    font-size: 12px;
+  }
+
+  header {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .navbar a {
+    margin-left: 10px;
+    font-size: 0.9em;
+  }
+
+  .main {
+    text-align: center;
+    justify-content: center;
+    padding: 120px 20px 50px;
+  }
+
+  .content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}

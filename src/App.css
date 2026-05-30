@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 10px 100px;
+  background-color: black;
+}
+
+.logo {
+  width: 50px;
+}
+
+.navbar a {
+  font-size: 1.1em;
+  color: white;
+  text-decoration: none;
+  margin-left: 40px;
+}
+
+.navbar a:hover {
+  color: gold;
+  border-bottom: 2px solid gold;
+}
+
+/* MAIN SECTION */
+.main {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+
+  background-image: url(/images/Coins.JPG);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.main h2 {
+  color: gold;
+  font-size: 1.4em;
+}
+
+.main h2 span {
+  font-size: 3em;
+  color: white;
+}
+
+.main h3 {
+  color: gold;
+  font-size: 2em;
+}
+
+/* BUTTON */
+.main-btn {
+  background: white;
+  padding: 15px 30px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+/* CARDS */
+.cards {
+  background-image: url(/images/BlackAndWhite.JPG);
+  padding: 100px;
+}
+
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  width: 250px;
+  margin: 10px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* PROJECT ICON */
+.icon {
+  font-size: 50px;
+  text-align: center;
+}
+
+/* FOOTER */
+.footer {
+  background: black;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* FIX MEDIA QUERY */
+@media screen and (max-width: 641px) {
+  body {
+    font-size: 12px;
+  }
+
+  .content {
+    flex-direction: column;
+    align-items: center;
+  }
+}
